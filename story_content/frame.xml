@@ -1,0 +1,1556 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="npnxnanbnsnfns00000100101" textdirection="ltr" textengine="DirectWrite" device="false" fontscale="100" captionFontScale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" outputtype="undefined" theme="classic">
+  <layouts>
+    <layout name="npnxnanbsnfns00000100101" font="Open Sans" controllayout="npnxnanbsnfns00000100101" colorscheme="npnxnanbnsnfns00000100101" string_table="npnxnanbnsnfns00000100101" />
+    <layout name="pxabnsnfns00000100101" font="Open Sans" controllayout="pxabnsnfns00000100101" colorscheme="npnxnanbnsnfns00000100101" string_table="npnxnanbnsnfns00000100101" />
+    <layout name="npxnabnsnfns00000100101" font="Open Sans" controllayout="npxnabnsnfns00000100101" colorscheme="npnxnanbnsnfns00000100101" string_table="npnxnanbnsnfns00000100101" />
+    <layout name="npnxnanbnsnfns00000100101" font="Open Sans" controllayout="npnxnanbnsnfns00000100101" colorscheme="npnxnanbnsnfns00000100101" string_table="npnxnanbnsnfns00000100101" />
+    <layout name="pxabnsnfns00000100100" font="Open Sans" controllayout="pxabnsnfns00000100100" colorscheme="npnxnanbnsnfns00000100101" string_table="npnxnanbnsnfns00000100101" />
+    <layout name="pnxnanbnsnfns00000100101" font="Open Sans" controllayout="pnxnanbnsnfns00000100101" colorscheme="npnxnanbnsnfns00000100101" string_table="npnxnanbnsnfns00000100101" />
+    <layout name="pnxanbnsnfns00000100101" font="Open Sans" controllayout="pnxanbnsnfns00000100101" colorscheme="npnxnanbnsnfns00000100101" string_table="npnxnanbnsnfns00000100101" />
+    <layout name="pxanbnsnfns00000100101" font="Open Sans" controllayout="pxanbnsnfns00000100101" colorscheme="npnxnanbnsnfns00000100101" string_table="npnxnanbnsnfns00000100101" />
+  </layouts>
+  <control_options>
+    <optiongroups>
+      <optiongroup name="sidebaroptions">
+        <options>
+          <option name="title_enabled" value="true">
+            <options>
+              <option name="title_text" value="EMU - Trainset Identification" />
+            </options>
+          </option>
+          <option name="logo_enabled" value="false">
+            <options />
+          </option>
+          <option name="sidebar_enabled" value="false">
+            <options>
+              <option name="sidebarpos" value="left" />
+              <option name="closed" value="false" />
+            </options>
+          </option>
+          <optionlist name="tabs">
+            <listitems>
+              <listitem name="resources" value="true" group="linkright" />
+              <listitem name="outline" value="false" group="sidebar" />
+              <listitem name="glossary" value="false" group="sidebar" />
+              <listitem name="transcript" value="false" group="sidebar" />
+            </listitems>
+          </optionlist>
+          <option name="time_enabled" value="false">
+            <options>
+              <option name="time_format" value="elapsed" />
+            </options>
+          </option>
+          <option name="video_enabled" value="false">
+            <options>
+              <option name="height" value="135" />
+            </options>
+          </option>
+          <option name="logoAltText" />
+        </options>
+      </optiongroup>
+      <optiongroup name="menuoptions">
+        <options>
+          <option name="flow" value="free" />
+          <option name="wraplistitems" value="false" />
+          <option name="tooltips" value="true" />
+          <option name="autocollapse" value="true" />
+          <option name="autonumber" value="false" />
+          <option name="enableresultsicons" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="controls">
+        <options>
+          <option name="volume" value="true" />
+          <option name="seekbar" value="false">
+            <options>
+              <option name="readonly" value="false" />
+              <option name="readonlyOnce" value="false" />
+            </options>
+          </option>
+          <option name="pauseplay" value="false" />
+          <option name="replay" value="false" />
+          <option name="search" value="false" />
+          <option name="closed_captions" value="true">
+            <options>
+              <option name="font" value="Open Sans" />
+            </options>
+          </option>
+          <option name="settings" value="true" />
+          <option name="fullScreenToggle" value="false" />
+          <option name="playbackSpeedControl" value="false" />
+        </options>
+      </optiongroup>
+      <optiongroup name="bottombaroptions">
+        <options>
+          <option name="bottombar_enabled" value="true" />
+        </options>
+      </optiongroup>
+    </optiongroups>
+  </control_options>
+  <control_layouts>
+    <control_layout name="npnxnanbsnfns00000100101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="true" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns00000100101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npxnabnsnfns00000100101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npnxnanbnsnfns00000100101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns00000100100">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="false" />
+    </control_layout>
+    <control_layout name="pnxnanbnsnfns00000100101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pnxanbnsnfns00000100101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxanbnsnfns00000100101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+  </control_layouts>
+  <colorschemes>
+    <colorscheme name="npnxnanbnsnfns00000100101">
+      <color_group name="accessibility">
+        <group_colors>
+          <color name="focus_rect">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFF00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="infopanel">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x7C2280" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x0000EE" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="title_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x999999" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="infopanelpopup">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x7C2280" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x0000EE" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE9E9E9" alpha="100" stop="0" />
+                <color rgb="0xCFCFCF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bio_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x999999" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="timer">
+        <group_colors>
+          <color name="duration">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x00D7FF" alpha="100" stop="0" />
+                <color rgb="0x00ABFF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="elapsed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFEE347" alpha="100" stop="0" />
+                <color rgb="0xFCCC2A" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="stroke">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC7C7C7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="window">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xEAEAEA" alpha="100" stop="0" />
+                <color rgb="0xCFCFCF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF3F3F3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF7F7F7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD3D3D3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="20" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="editor">
+        <group_colors>
+          <color name="slide_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="html_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF5F5F5" alpha="100" stop="0" />
+                <color rgb="0xC7C7C7" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF2F2F2" alpha="100" stop="0" />
+                <color rgb="0xAFAFAF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC7C7C7" alpha="100" stop="0" />
+                <color rgb="0xF4F4F4" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB1B1B1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF0F0F0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="listitem">
+        <group_colors>
+          <color name="selected_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="lines">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xDFDFDF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE6E6E6" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="viewed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x909090" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC0E2F1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="base">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD3D3D3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF7F7F7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE9E9E9" alpha="100" stop="0" />
+                <color rgb="0xCFCFCF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE9E9E9" alpha="100" stop="0" />
+                <color rgb="0xF3F3F3" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="menu_shade">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xDBDBDB" alpha="100" stop="0" />
+                <color rgb="0xC3C3C3" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slide_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE9E9E9" alpha="100" stop="0" />
+                <color rgb="0xCFCFCF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="button">
+        <group_colors>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF5F5F5" alpha="100" stop="0" />
+                <color rgb="0xC7C7C7" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF2F2F2" alpha="100" stop="0" />
+                <color rgb="0xAFAFAF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC7C7C7" alpha="100" stop="0" />
+                <color rgb="0xF4F4F4" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB1B1B1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF0F0F0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xCFCFCF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="checkbox">
+        <group_colors>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="check">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x33CC00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6BF8FF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="logo">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="menu">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF3F3F3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="scrollarea">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0xDEDEDE" alpha="100" stop="0" />
+                <color rgb="0xE8E8E8" alpha="100" stop="128" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF6F6F6" alpha="100" stop="0" />
+                <color rgb="0xF3F3F3" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC4C4C4" alpha="100" stop="0" />
+                <color rgb="0xB2B2B2" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xCBCBCB" alpha="100" stop="0" />
+                <color rgb="0xBABABA" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icons">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD9D9D9" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="detaila">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xA7A7A7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="detailb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xCFCFCF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="searchinput">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xDFDFDF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xADADAD" alpha="100" stop="0" />
+                <color rgb="0xFAFAFA" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icon">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8A8A8A" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF5F5F5" alpha="100" stop="0" />
+                <color rgb="0xC7C7C7" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6BF8FF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8A8A8A" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x333333" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="seekcontrol">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF5F5F5" alpha="100" stop="0" />
+                <color rgb="0xC7C7C7" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB1B1B1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+                <color rgb="0xEEEEEE" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE7E7E7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_position">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2D2D2D" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF0F0F0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="tabs">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF3F3F3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x333333" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x333333" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF0F0F0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="transcript">
+        <group_colors>
+          <color name="div">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE1E1E1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="outline">
+        <group_colors>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC6C6C6" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF9F9F9" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE1E1E1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x0000EE" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="resource">
+        <group_colors>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE0E0E0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="glossary">
+        <group_colors>
+          <color name="selected_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC0E2F1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE6E6E6" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE2E2E2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE2E2E2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE7E7E7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="volume">
+        <group_colors>
+          <color name="thumb_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xA5A5A5" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD4D4D4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC8C8C8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF2F2F2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBCBCBC" alpha="100" stop="0" />
+                <color rgb="0xBCBCBC" alpha="100" stop="128" />
+                <color rgb="0xC3C3C3" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+    </colorscheme>
+  </colorschemes>
+  <string_tables>
+    <string_table name="npnxnanbnsnfns00000100101">
+      <string id="acc_active">active</string>
+      <string id="acc_closed_captions">Closed captions.</string>
+      <string id="acc_definition">definition</string>
+      <string id="acc_enter_fullscreen">Enter full-screen mode</string>
+      <string id="acc_exit_fullscreen">Exit full-screen mode</string>
+      <string id="acc_finish">finish</string>
+      <string id="acc_locked">locked</string>
+      <string id="acc_modern_video_captions">video captions</string>
+      <string id="acc_modern_video_fullscreen">full-screen video</string>
+      <string id="acc_modern_video_mute">mute video</string>
+      <string id="acc_modern_video_pause">pause video</string>
+      <string id="acc_modern_video_pip">picture-in-picture</string>
+      <string id="acc_modern_video_play">play video</string>
+      <string id="acc_modern_video_playback_speed">playback speed</string>
+      <string id="acc_modern_video_settings">video settings</string>
+      <string id="acc_modern_video_volume">video volume</string>
+      <string id="acc_next">next</string>
+      <string id="acc_pause">pause</string>
+      <string id="acc_play">play</string>
+      <string id="acc_playback_speed">playback speed</string>
+      <string id="acc_previous">previous</string>
+      <string id="acc_replay">replay</string>
+      <string id="acc_resources">resources</string>
+      <string id="acc_search_input">search</string>
+      <string id="acc_skipnavigation">Back to top</string>
+      <string id="acc_slide_progress">slide progress</string>
+      <string id="acc_submit">submit</string>
+      <string id="acc_submitall">submit all</string>
+      <string id="acc_three_image_count_of_total_item_visited">%count% of %total% item visited</string>
+      <string id="acc_three_image_count_of_total_items_visited">%count% of %total% items visited</string>
+      <string id="acc_three_image_step_count_of_total">step %count% of %total%</string>
+      <string id="acc_visited">visited</string>
+      <string id="acc_volume">volume</string>
+      <string id="accessible_text">Accessible text</string>
+      <string id="acctext_shortcut">Toggle accessible text</string>
+      <string id="action">Action</string>
+      <string id="alt_key">Alt</string>
+      <string id="bio">Bio</string>
+      <string id="check_include">Check to include</string>
+      <string id="clear">Clear and return to menu</string>
+      <string id="close">Close</string>
+      <string id="closed_captions">Captions</string>
+      <string id="closed_captions_tip">Toggle captions</string>
+      <string id="closedcaptions_shortcut">Toggle closed captions</string>
+      <string id="continue">Continue</string>
+      <string id="continueresponsive">Continue</string>
+      <string id="ctrl_key">Ctrl</string>
+      <string id="definition">Definition</string>
+      <string id="desktop_start">Start Course</string>
+      <string id="disabled_orientation">Please rotate your device</string>
+      <string id="enable_keyboardshortcuts">Enable keyboard shortcuts</string>
+      <string id="enter_key">Enter</string>
+      <string id="exit">Exit</string>
+      <string id="filter">Filter</string>
+      <string id="finish">FINISH</string>
+      <string id="fullscreen_shortcut">Toggle full-screen mode</string>
+      <string id="glossary">Glossary</string>
+      <string id="keyboardshortcuts">Keyboard Shortcuts</string>
+      <string id="keyboardshortcuts_lower">Keyboard shortcuts</string>
+      <string id="mobile_start">Start Course</string>
+      <string id="modern_video_captions_label">Captions</string>
+      <string id="modern_video_captions_off">Off</string>
+      <string id="modern_video_captions_on">On</string>
+      <string id="modern_video_normal_speed">Normal</string>
+      <string id="modern_video_playback_settings">Video Playback Settings</string>
+      <string id="modern_video_playback_speed_title">Playback Speed</string>
+      <string id="modern_video_settings_close">close video settings</string>
+      <string id="more_info">More info</string>
+      <string id="mute_shortcut">Mute / unmute</string>
+      <string id="mute_tip">Mute</string>
+      <string id="next">NEXT</string>
+      <string id="next_shortcut">Next slide</string>
+      <string id="next_slide_tip">Next slide</string>
+      <string id="outline">Menu</string>
+      <string id="pause_tip">Pause</string>
+      <string id="play_tip">Play</string>
+      <string id="playback_speed_normal">Normal</string>
+      <string id="playback_speed_title">Playback Speed</string>
+      <string id="playpause_shortcut">Play / pause</string>
+      <string id="prev">PREV</string>
+      <string id="previous_shortcut">Previous slide</string>
+      <string id="previous_slide_tip">Previous slide</string>
+      <string id="progress_hour">hour</string>
+      <string id="progress_hours">hours</string>
+      <string id="progress_minute">minute</string>
+      <string id="progress_minutes">minutes</string>
+      <string id="progress_second">second</string>
+      <string id="progress_seconds">seconds</string>
+      <string id="question_list">Question List</string>
+      <string id="replay_shortcut">Replay slide</string>
+      <string id="replay_tip">Replay</string>
+      <string id="resources">Resources</string>
+      <string id="restart">Restart</string>
+      <string id="resume">Resume</string>
+      <string id="search">Search...</string>
+      <string id="search_in">Search in:</string>
+      <string id="search_results">Search Results</string>
+      <string id="search_toggle">Search</string>
+      <string id="send_an_email">Send an email</string>
+      <string id="settings_tip">Settings</string>
+      <string id="shift_key">Shift</string>
+      <string id="shortcut">Shortcut</string>
+      <string id="shortcuthelp">List keyboard shortcuts</string>
+      <string id="sidebar_toggle">Sidebar Toggle</string>
+      <string id="slide_text_chk">Slide Text</string>
+      <string id="spacebar_key">Space</string>
+      <string id="streaming_video_local_playback_learn_more">Learn More</string>
+      <string id="streaming_video_local_playback_republish">To watch this video, use the preview feature in Storyline 360, upload your published output to a server, publish to Review 360, or switch to static video quality.</string>
+      <string id="streaming_video_local_playback_title">Streaming video is unavailable for local playback.</string>
+      <string id="submit">SUBMIT</string>
+      <string id="submit_shortcut">Submit slide</string>
+      <string id="submit_tip">Submit</string>
+      <string id="submitall">SUBMIT ALL</string>
+      <string id="terms">Terms</string>
+      <string id="three_image_audio">audio</string>
+      <string id="three_image_camera_down">camera moved down</string>
+      <string id="three_image_camera_left">camera moved left</string>
+      <string id="three_image_camera_right">camera moved right</string>
+      <string id="three_image_camera_up">camera moved up</string>
+      <string id="three_image_count_of_total">%count% of %total%</string>
+      <string id="three_image_count_of_total_visited">%count% of %total% visited</string>
+      <string id="three_image_hotspot">hotspot</string>
+      <string id="three_image_instructions">Use the w, a, s, and d keys to move around the 360 degree image. Press the tab key to jump to interactive markers and hotspots.</string>
+      <string id="three_image_interaction">360 degree image interaction</string>
+      <string id="three_image_interaction_free">free exploration mode</string>
+      <string id="three_image_interaction_guided">guided tour mode</string>
+      <string id="three_image_interaction_next">next</string>
+      <string id="three_image_interaction_prev">previous</string>
+      <string id="three_image_interaction_step">step</string>
+      <string id="three_image_item">item</string>
+      <string id="three_image_items">items</string>
+      <string id="three_image_label">label</string>
+      <string id="three_image_marker">marker</string>
+      <string id="three_image_of">of</string>
+      <string id="three_image_pause_audio">pause audio</string>
+      <string id="three_image_pause_video">pause video</string>
+      <string id="three_image_play_audio">play audio</string>
+      <string id="three_image_play_video">play video</string>
+      <string id="three_image_progress_audio">progress</string>
+      <string id="three_image_progress_video">progress</string>
+      <string id="three_image_tooltip">tooltip</string>
+      <string id="three_image_total_item">%total% item</string>
+      <string id="three_image_total_items">%total% items</string>
+      <string id="three_image_video">video</string>
+      <string id="three_image_video_volume">video volume</string>
+      <string id="three_image_visited">visited</string>
+      <string id="togglezoom">Toggle zoom to fit</string>
+      <string id="transcript">Notes</string>
+      <string id="transcript_chk">Notes</string>
+      <string id="unmute_tip">Unmute</string>
+      <string id="zoom_to_fit">Zoom to fit</string>
+    </string_table>
+  </string_tables>
+  <fonts>
+    <font name="Open Sans">
+      <files>
+        <file bold="true" italic="false" />
+        <file bold="false" italic="false" />
+      </files>
+    </font>
+  </fonts>
+  <sounds enabled="true" />
+  <nav_data>
+    <outline>
+      <links>
+        <slidelink slideid="_player.5hOOM4lezPY" displaytext="Untitled Scene" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.5hOOM4lezPY.6kI68sd2MUy" displaytext="Landing Page" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6EFQn5uCEZb" displaytext="Learning Objectives" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5lrjcfU5BGt" displaytext="Introduction" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5t4ojpQLNSu" displaytext="Ass Landing Page" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5louDIXDbGO" displaytext="What does EMU stand for? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5elZS8ZnA6x" displaytext="What does EMU stand for? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6YXC8cQf7WZ" displaytext="How many trailer bogies are there in a 6 cars single unit EMU trainset?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5kBX65rvGc0" displaytext="How many motor bogies are there in a 6 car single unit EMU trainset?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5iFi7NnxQvX" displaytext="Internal Equipment" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6HJZA3TqAMG" displaytext="Internal Equipment" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5wu6cGhX3Lf" displaytext="Cab to Cab Communication" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5zVF50pvkLV" displaytext="Gangway (Type B)" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6rb3YRWEmqo" displaytext="Select two components that are showing on this picture" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6aOI3yoXjFG" displaytext="How many bogies per car?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6IzQkjUIV4p" displaytext="What does AASU stand for?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6ZlJantShBX" displaytext="What does WSP stand for?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6a77kHcMtil" displaytext="Select two types of displays that displays the destination of the train." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6l9rCaCCB84" displaytext="Module 3" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6D5jw2D2Vl1" displaytext="Communications" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6HeF14Isrn4" displaytext="On Train Data Recorder (OTDR)" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.66KG17I0N7t" displaytext="Closed Circuit TV System (CCTV)" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5a6SPN9aJ5Q" displaytext="European Rail Traffic Management System (ERTMS)" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6UKm2eSgAjE" displaytext="3.15	Train Control and Monitoring System (TCMS) " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5qghdlDOQlp" displaytext="Public Information System" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5eOoJ7VM147" displaytext="Public Address System" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.66X9amteRu3" displaytext="Call For Aid (CFA)" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6T8fEJvP6w3" displaytext="Passenger Emergency Alarm (PEA)" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6DCdEFlOepE" displaytext="Passenger Emergency Intercom (PEI)" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.699OgmPApxW" displaytext="Door light indicator" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5toPSSAjhp0" displaytext="Seats" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6WenreD31Up" displaytext="Lighting" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.63Vpo0NPJDT" displaytext="Fire detection" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6agt5Bv7aQx" displaytext="Internal cab door" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5wsic7Z2jZb" displaytext="Low Voltage cubicles" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6fDDhOPvK2y" displaytext="Architecture" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6Inb7Ep0ACc" displaytext="Keys" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6UaLMiejZyY" displaytext="Master controller " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5XUbjwNrwm6" displaytext="Dead man system" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5hetaR4LFLS" displaytext="LV (Low Voltage) 1 Electrical cubicle" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5qscOfhlKAc" displaytext="DD1" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5uqKvnhpMIw" displaytext="Driver’s desk" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6qwzNmt8DcT" displaytext="Train performance" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5iTk0nVlOtf" displaytext="Train performance" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6MiirmIFWEe" displaytext="General description" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6lK8ceypdOd" displaytext="Cars Numbering" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6MThv96F13m" displaytext="Cars Numbering" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6XPemGtH66f" displaytext="Cars Numbering" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6lde2JbHHa1" displaytext="Which of the following components are found externally on the EMU roof, underframe, sides, and front? (Select all that apply.)" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5ffQQD0YL2l" displaytext="Completed" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5tbtR2UJ2ph" displaytext="What does EMU stand for?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6UrocCBDs5t" displaytext="How many cars/coaches does the EMU have?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5deoOZLZfvc" displaytext="What voltage does the EMU use?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6caSJGZLTkd" displaytext="Which of the following correctly lists the cars/coaches of the EMU?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6benJ60iO21" displaytext="Completed" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6KVwn8GCUUw" displaytext="Lateral Displays" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6pofHkawUGQ" displaytext="Gangway (Type A)" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5uTWFtC5y9d" displaytext="Gangway (Type B)" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6FxE7aow2kB" displaytext="Gangway (Type B)" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6hwN3wcRyr8" displaytext="Select the components that are found on the roof of the EMU:" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5Z5f6QbK09b" displaytext="Module 2" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5Y6JpTcejbg" displaytext="Underframe" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6gq3gakUUdP" displaytext="Front End &amp;amp; Rear" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5ZBClUan01X" displaytext="Cab: External lighting" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5pwxki4NXP6" displaytext="Coupling Systems" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.647FNAJvzkt" displaytext="Heating, Ventilation and Air-Conditioning (HVAC)" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6n4LDHR75Uf" displaytext="Cab: Equipment to ensure visibility" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6DihuCFDWxR" displaytext="Cab: Frontal Display" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5n6266piypg" displaytext="High Voltage (HV) equipment and Traction" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6dgARbRqzhv" displaytext="Medium and Low Voltage" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5pckDyw1DPt" displaytext="Air Supply Production" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5zkiM2QVWiJ" displaytext="Bogies" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.66qIo2Dr4Rs" displaytext="Brake System" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6H64axq1IP2" displaytext="Eurobalise Antenna and Doppler radar" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5mZDC7tX1GN" displaytext="Roof" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6l6DwBL4gFD" displaytext="HV &amp;amp; Patograph" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6M5IEtZuBBG" displaytext="Indicate on the picture below the location of the DDU, the master controller and the Emergency Brake pushbutton, Click or tab on the following controls in the image below: DDU, the master controller, and the Emergency Brake pushbutton." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6lG7lXiUOVx" displaytext="Mention 3 components that are found on the roof of the M1 and M2 cars." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6AfQuAsTPOY" displaytext="Name two main components of the master controller?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5yyEmYDwmiv" displaytext="A single unit trainset has a maximum of 6 coaches." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5oxNlgKqlzZ" displaytext="A Single EMU trainset has a maximum of 2 coaches." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6Pb0ey3y0Ut" displaytext="The purpose of the dead man system is to monitor the driver’s state of alertness." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6011oXVZctv" displaytext="What type of traction motors are used on the EMU train?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5VYj0xSXg3l" displaytext="The anti-climbers are used to deflect vertical load impacts away from the cab and also prevent overriding the end frame and destroying the cab. " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.62LQ8Az4KHB" displaytext="What is the definition of a trailer car for the EMU trainset?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6WFuQpAeUKX" displaytext="Explain the function of the gangway. " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6mMp2pcfQPj" displaytext="Mention 3 components that are found on the roof of the M1 and M2 cars." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6NWWTzMlfEe" displaytext="What is your understanding of the motorized car for the EMU trainset?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5mpvu3kCL5E" displaytext="What does HVAC stand for? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5gWmh9Wr7fb" displaytext="Give two information displays on the frontal Display of the train" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5ZdyO3xZxef" displaytext="Name the 2 different types of couplers that are provided on the EMU train." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5gjrMWV4tpf" displaytext="Name three functional positions of the PEA. " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6bHyMoWPWen" displaytext="Explain the main function of the pantographs." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.67qz93Dy6wF" displaytext="Where is it located? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5WpHKiqorM8" displaytext="Explain the main function of the Auxiliary Converters." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5hWYl3E2lKM" displaytext="What is the main function of the batteries?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.66kMk3UoSSr" displaytext="What is the purpose of the Auxiliary Air Supply Unit? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.650lAXyNGRH" displaytext="Name 2 main components of the mechanical braking system provided on the bogie." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6EEjOY4qLzD" displaytext="Where is the PEA (Passenger Emergency Alarm) located in the saloon?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5dfT0WlQ1Tx" displaytext="Name two main components of the master controller?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6nhISDUjESI" displaytext="The purpose of the dead man system is to monitor the driver’s state of alertness." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6530dzdn1WT" displaytext="Explain the purpose of the Public Address System?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6JiZVRZ3cGf" displaytext="What does DDU stand for and where is it located?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.61v5n857AxE" displaytext="How many smoke detectors are fitted in a motorized car?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6H8XJCknzzN" displaytext="What is the function of the WSP (Wheel Slide Protection)?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5jGbQh3zGyQ" displaytext="Indicate on the picture below the location of the DDU, the master controller and the Emergency Brake pushbutton, Click or tab on the following controls in the image below: DDU, the master controller, and the Emergency Brake pushbutton." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5oczbeySOyS" displaytext="What does the abbreviation TCMS stand for?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6ieEeJ71E50" displaytext="Where are the traction boxes (or propulsion box) located? Explain its function. " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.661nLOw3TPJ" displaytext="What does PEI stand for and where is it located?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6fDezuWEQgA" displaytext="Where is the isolation and earthing device located? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5zDhXhFi3x5" displaytext="Name and give the location of the equipment below." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6RBun8J5XLv" displaytext="What does OTDR stand for and where is it located? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6QVbvRAWw1P" displaytext="Complete the table below by dragging the correct lamp status and dropping it into the &amp;quot;Lamp Status&amp;quot; column cells. Once you are done, drag the lamp color and drop it into the &amp;quot;Lamp Color&amp;quot; column cells." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6mbfhesAVKy" displaytext="Drag the correct car name and drop it into the car, starting from the left side of the train." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6L0jfkjkL7e" displaytext="Indicate the module number and the car name indicated by the following picture." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5tXa6ndSecm" displaytext="What type of traction motors are used on the EMU train?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5YKRKrc75T1" displaytext="How many antennas are on the roof of a TC from trainset 21 upwards?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6pVFrMOuHVL" displaytext="How many secondary suspension air tanks are on the TC cars from Train set 26 upwards? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.65W9OCFSeCw" displaytext="How many antennas are on the roof of M2 cars from trainset 21 upwards?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5WD9KRXlle9" displaytext="What is the difference between 1st and 2nd generation MASUs? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6JixtOKf4CR" displaytext="Certificate" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5YCjegzWCMW" displaytext="What does CFA stand for?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.69AiZd2Ahii" displaytext="How will the Train Driver know if the coupling of modules has been successfully completed? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5mFxIEOXSXR" displaytext="Explain the main function of the pantographs." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6BoQ1OqwRLT" displaytext="Where are the HV Boxes located? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5wHHjhnaoaM" displaytext="Explain the main function of the Auxiliary Converters." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6BmdVperYfm" displaytext="What is the main function of the batteries?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6n9bf49yu27" displaytext="What is the purpose of the Auxiliary Air Supply Unit? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.60szMVRb0re" displaytext="Where is the PEA (Passenger Emergency Alarm) located in the saloon?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6bBo7a0zlvv" displaytext="Explain the purpose of the Public Address System?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5q1pTbnFj4m" displaytext="What does DDU stand for and where is it located?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5e3O4lXavf2" displaytext="How many smoke detectors are fitted in a Motorized Car?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5vQ20wKudu6" displaytext="What is the function of the WSP (Wheel Slide Protection)?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6gsIy8vkKX3" displaytext="What does the abbreviation TCMS stand for?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6LwskABNohJ" displaytext="What does PEI stand for and where is it located?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5d9ij1qt4UU" displaytext="Where is the isolation and earthing device located? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.601IUSaNHCc" displaytext="What does OTDR stand for and where is it located? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5cavXbbesAB" displaytext="What is the difference between 1st and 2nd Generation MASUs? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5ajKcgPBgl3" displaytext="How many antennas are on the roof of M2 cars from trainset 21 upwards?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6KjyZrnuMCe" displaytext="Certificate" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6lUh3OFVB0O" displaytext="What is your understanding of the motorized car for the EMU trainset?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5VMqLDBTgFq" displaytext="What does HVAC stand for? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5suFIoF9pGS" displaytext="Name the 2 different types of couplers that are provided on the EMU train." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5u5VXrbJQyY" displaytext="Name two main components of the master controller?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6OMkcXwcwpp" displaytext="Where is the PEA (Passenger Emergency Alarm) located in the saloon?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5pPaVn6nSiI" displaytext="Explain the purpose of the Public Address System?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5poqXPZ5njY" displaytext="What does HSCB stand for and where is it located?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.69OIlydD8oN" displaytext="How many smoke detectors are fitted in a Motorized Car?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6LlqFDqq3nc" displaytext="What is the function of the WSP (Wheel Slide Protection)?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5aZGhwEKBBb" displaytext="Where are the traction boxes (or propulsion box) located? Explain its function. " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6gsMNd36GYV" displaytext="Name 2 main components of the Mechanical braking system provided on the bogie." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6413eQthGzm" displaytext="What does the abbreviation TCMS stand for?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6kXSUSnh5lq" displaytext="Where are the traction boxes (or propulsion box) located? Explain its function. " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5mV6sGN7rxS" displaytext="What does PEI stand for and where is it located?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6Qm9Yt9LyLp" displaytext="Where is the isolation and earthing device located? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5vXEY4PYlhX" displaytext="Name and give the location of the equipment below." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5ucqTwfV2Vc" displaytext="What does OTDR stand for and where is it located? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6lz49LNqCrn" displaytext="Complete the table below by dragging the correct lamp status and dropping it into the &amp;quot;Lamp Status&amp;quot; column cells. Once you are done, drag the lamp color and drop it into the &amp;quot;Lamp Color&amp;quot; column cells." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5bBrexdaErn" displaytext="Drag the correct car name and drop it into the car, starting from the left side of the train." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6cKrIodtF6c" displaytext="Indicate the module number and the car name indicated by the following picture." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6j15QAooqs1" displaytext="What type of traction motors are used on the EMU train?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5l5dH3zrsMC" displaytext="How many antennas are on the roof of a TC from trainset 21 upwards?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.65k2MAlBFlp" displaytext="How many secondary suspension air tanks are on the TC cars from Train set 26 upwards? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6DacFxjNebf" displaytext="How many antennas are on the roof of M2 cars from trainset 21 upwards?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6gZmeUarayW" displaytext="Certificate" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5xDTcvpYOqW" displaytext="What does EMU stand for? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6KYxyaQYz4J" displaytext="How many trailer bogies are there in a 6 cars single unit EMU trainset?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6DQtBw2k9BW" displaytext="The maximum permissible speed of the trainset is 100 km/h" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6j2TheZC8Qe" displaytext="What does HVAC stand for? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5X68sEdZ6iZ" displaytext="Explain the main function of the pantographs." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5dFGYKmal3x" displaytext="Explain the main function of the Auxiliary Converters." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.634E20tD86n" displaytext="What is the main function of the batteries?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5t0zLe6HsAS" displaytext="What is the purpose of the Auxiliary Air Supply Unit? " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5sgSuGd7ynr" displaytext="Where is the AASU located?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5zxCiS0pIwZ" displaytext="Explain the function of the surge arrester." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5bGZeIOR3y1" displaytext="Mention 3 components that are found on the roof of the M1 and M2 cars." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6kA8nIAVw8m" displaytext="What is your understanding of the motorized car for the EMU trainset?" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6LvdzxsPL2B" displaytext="Name the 2 different types of couplers that are provided on the EMU train." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6iNdZPs99nK" displaytext="Name three functional positions of the PEA. " expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6FQmSZxHXRZ" displaytext="Name 2 main components of the Mechanical braking system provided on the bogie." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6MMWSUYxpgP" displaytext="Give two information displays on the frontal Display of the train" expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6UvqBQ85R7L" displaytext="Complete the table below by dragging the correct lamp status and dropping it into the &amp;quot;Lamp Status&amp;quot; column cells. Once you are done, drag the lamp color and drop it into the &amp;quot;Lamp Color&amp;quot; column cells." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5fcMTl9gR27" displaytext="Drag the correct car name and drop it into the car, starting from the left side of the train." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5ryJ2gTqATH" displaytext="Name and give the location of the equipment below." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.5u4gQdumKAc" displaytext="Indicate the module number and the car name indicated by the following picture." expand="false" type="slide" />
+            <slidelink slideid="_player.5hOOM4lezPY.6lxdtL1mHn7" displaytext="Indicate on the picture below the location of the DDU, the master controller and the Emergency Brake pushbutton, Click or tab on the following controls in the image below: DDU, the master controller, and the Emergency Brake pushbutton." expand="false" type="slide" />
+          </links>
+        </slidelink>
+      </links>
+    </outline>
+  </nav_data>
+  <resource_data description="&lt;p align='left'&gt;&lt;font face='Open Sans' style='font-size: 11px;' size='11' color='#444444'&gt;Here are some useful links and documents:&lt;/font&gt;&lt;/p&gt;" />
+  <transcript_data />
+  <glossary_data />
+</bwFrame>
